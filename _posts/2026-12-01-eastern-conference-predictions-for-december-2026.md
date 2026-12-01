@@ -35,7 +35,7 @@ It is worth noting that I am super amateur at basketball analytics and this is e
 
 **Atlanta Hawks**: Genuinely, I never know what to expect when I see the Hawks on the schedule. I know next to nothing about their coaching situation, but they always put up a decent fight in both the regular season and up to the second round of the playoffs. Every team that encounters them has a difficult series, it seems. They can claw through this now-weakened conference.
 
-**Miami Heat**: OKAY FINE. YOU CAN MAKE THE PLAYOFFS, GIANNIS.
+**Miami Heat**: OKAY, FINE. YOU CAN MAKE THE PLAYOFFS, GIANNIS.
 
 **Indiana Pacers**: The Pacers just cannot get anything going, and *especially* not without Hali. They keep dropping, leaving their hopes of even making the playoffs a shadow in the wake of their 2025 run.
 
