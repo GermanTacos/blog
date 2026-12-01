@@ -1,7 +1,7 @@
 ---
 title: Eastern Conference Predictions for December 2026
 description: A sad downturn for me and my conference.
-date: 2026-12-01 00:00:00 -0400
+date: 2026-12-01 00:00:00 -0500
 categories: [SPORTS]
 tags: [sports, basketball, east, eastern conference]
 image:
